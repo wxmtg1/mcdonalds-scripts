@@ -1,0 +1,364 @@
+DwProx Net2+ PaxtonSettings
+
+local Settings = {
+
+	-- / General Settings / --
+	["OpenTime"] = 10,
+
+	["Accepted"] = function (): ()
+		script.Parent.Parent:WaitForChild("DoorUnlockingAPIThings"):Fire("Open")
+	end,
+	["Return"] = function (): ()
+		script.Parent.Parent:WaitForChild("DoorUnlockingAPIThings"):Fire("Close")
+	end,
+	["Denied"] = function (): ()
+		return false
+	end,
+
+	-- / Webhook Settings / --
+	["LogCorrectScans"] = false,
+	["LogIncorrectScans"] = false,
+	["LogButtonPresses"] = false,
+	["LogDoorReleases"] = false,
+
+	["GameLogo"] = "",
+	["DoorName"] = "",
+
+	-- / Global API Settings / --
+	["GAPI-Lock"] = true,
+	["GAPI-Fire"] = true,
+	["GAPI-Open"] = true,
+	["GAPI-Hold"] = true,
+	["GAPI-ResetReleases"] = true,
+
+	-- / Expanse Integration / --
+	["ExpanseEnabled"] = true,
+	["ExpanseLocation"] = script.ExpanseIntegration.Value,
+	["ExpanseInterfaceID"] = 1,
+
+	["DisableConsoleOutputs"] = false,
+
+	["CabinetMaximumAngle"] = -120,
+
+	-- / Whitelist Settings / -- 
+	["AuthorisedPeople"] = {
+		112672616, -- AlexG_1337
+		199830788, -- Coco_Beagle
+	}, 
+	["AuthorisedGroups"] = {
+		["35778770"] = {255, 254, 253, 252, 202, 201, 200, 199, 102, 101, 100, 10, 9, 8},
+	},
+	-----------------------------------------------------------------
+	["CabinetAuthorisedPeople"] = {
+		112672616, -- AlexG_1337
+		199830788, -- Coco_Beagle
+	}, 
+	["CabinetAuthorisedGroups"] = {
+		["35778770"] = {255, 254, 253, 252, 202, 201, 200, 199, 102, 101, 100, 10, 9, 8},
+	},
+	["DisableCabinetWhitelist"] = false,
+	-----------------------------------------------------------------
+	["DoorReleaseAuthorisedPeople"] = {
+		112672616, -- AlexG_1337
+		199830788, -- Coco_Beagle
+	},
+	["DoorReleaseAuthorisedGroups"] = {
+		["35778770"] = {255, 254, 253, 252, 202}, -- DuckyProductions
+	},
+	-----------------------------------------------------------------
+	["DoorBellAuthorisedPeople"] = {
+		112672616, -- AlexG_1337
+		199830788, -- Coco_Beagle
+	},
+	["DoorBellAuthorisedGroups"] = {
+		["5203509"] = {255}, -- DuckyProductions
+		["5150453"] = {255, 254, 253}, -- Whitehill
+	},
+	-----------------------------------------------------------------
+}
+return Settings
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Freestyle Drinks
+
+local Data = {
+	Drink1 = {
+		DisplayName = "Coca Cola",
+		MainColor = Color3.fromRGB(30,18,0),
+		Flavours = {
+			{
+				DisplayName = "Original",
+				ImageID = "97592497897008",
+				Color = Color3.fromRGB(30,18,0)
+			},
+			{
+				DisplayName = "Cherry",
+				ImageID = "116619151335335",
+				Color = Color3.fromRGB(255, 47, 68)
+			},
+			{
+				DisplayName = "Cherry Vanilla",
+				ImageID = "76896014820725",
+				Color = Color3.fromRGB(255, 60, 118)
+			},
+			{
+				DisplayName = "Lemon",
+				ImageID = "105537006678100",
+				Color = Color3.fromRGB(138, 145, 0)
+			},
+			{
+				DisplayName = "Lime",
+				ImageID = "104122755321328",
+				Color = Color3.fromRGB(0, 145, 0)
+			},
+			{
+				DisplayName = "Orange",
+				ImageID = "87611829023008",
+				Color = Color3.fromRGB(255, 85, 0)
+			},
+			{
+				DisplayName = "Vanilla",
+				ImageID = "91132261309340",
+				Color = Color3.fromRGB(212, 144, 99)
+			},
+			{
+				DisplayName = "Peach",
+				ImageID = "104860694394159",
+				Color = Color3.fromRGB(212, 144, 99)
+			}
+		}
+	},
+	Drink2 = {
+		DisplayName = "Coke Zero",
+		MainColor = Color3.fromRGB(30,18,0),
+		Flavours = {
+            -- Same as above. (Truncated)
+		}
+	},
+	Drink3 = {
+		DisplayName = "Diet Coke",
+		MainColor = Color3.fromRGB(30,18,0),
+		Flavours = {
+            -- Same as above. (Truncated)
+		}
+	},
+	Drink4 = {
+		DisplayName = "Dr Pepper",
+		MainColor = Color3.fromRGB(30,18,0),
+		Flavours = {
+            -- Same as above. (Truncated)
+		}
+	},
+	Drink5 = {
+		DisplayName = "Fanta",
+		MainColor = Color3.fromRGB(200,133,0),
+		Flavours = {
+            -- Same as above. (Truncated)
+		}
+	},
+	Drink6 = {
+		DisplayName = "Fanta Zero",
+		MainColor = Color3.fromRGB(200,133,0),
+		Flavours = {
+            -- Same as above. (Truncated)
+		}
+	},
+	Drink7 = {
+		DisplayName = "Sprite",
+		MainColor = Color3.fromRGB(156,156,156),
+		Flavours = {
+            -- Same as above. (Truncated)
+		}
+	},
+	Drink8 = {
+		DisplayName = "Sprite Zero",
+		MainColor = Color3.fromRGB(156,156,156),
+		Flavours = {
+            -- Same as above. (Truncated)
+		}
+	}
+}
+return Data
+
+EAS
+
+local Settings = {
+	-----------------------------------------------------------------
+	["SiteName"] = "Whitehill Group",
+	["ClockEnabled"] = true,
+	-----------------------------------------------------------------
+	["Login"] = {
+		["LowestAccessLevel"] = "Employee",
+		["SCOv3Location"] = workspace["JSM | SelfCheckout V3"],
+	},
+	["AutomaticIntegrations"] = {
+		["Applegate_VoCoVo"] = false,
+		["Kybo_Walvo"] = false,
+	},
+}
+return Settings
+
+ATM
+
+local Settings = {
+	-----------------------------------------------------------------
+	["Currency"] = "£",
+	["ATMCharge"] = nil,
+	["CardFlash"] = true,
+	["SecurityTimeout"] = 20,
+	["Images"] = {
+		TennerDecal = {"rbxassetid://5892488849","rbxassetid://5892491132"},
+		TwentyDecal = {"rbxassetid://5892492516","rbxassetid://5892493276"},
+		FiftyDecal = {"rbxassetid://5892494158","rbxassetid://5892493678"},
+	}
+	-----------------------------------------------------------------
+}
+return Settings
+
+SCO
+
+local Settings = { 
+	-----------------------------------------------------------------
+	["UITheme"] = "Default", 
+	["CustomThemeLogo"] = nil,
+	-----------------------------------------------------------------
+	["Currency"] = "£",
+	["JSMATMLocation"] = workspace["JSM | ATM V3"],
+	["ContactlessLimit"] = 100,
+	["InsertCardProximityPrompt"] = false, 
+	["PromptForBags"] = true,
+	["CarrierBagCharge"] = 0.05,
+	-----------------------------------------------------------------
+	["OperatorID"] = {
+		["Enabled"] = false,
+		["ShowPlayerWhenLoggedIn"] = true,
+	},
+	-----------------------------------------------------------------
+	["Maintenance"] = { -- 
+		["MaintenanceHatch-Users"] = { 
+			112672616, -- Example (AlexG_1337)
+			199830788, -- Example (Coco_Beagle)
+			9109291923, -- Example (roaxcean)
+		},
+		["MaintenanceHatch-Groups"] = {
+			["35778770"] = {255, 254, 253, 252, 202}, -- Example (Whitehill)
+		},
+		["DisableMaintenanceHatchWhitelist"] = false,
+	},
+	-----------------------------------------------------------------
+	["ReceiptCustomisation"] = {
+		["Enabled"] = true,
+		["Heading"] = "JSM Self Checkout",
+		["Subheading"] = "Customer Receipt",
+		["Footer"] = "Thank you for shopping with us!",
+		["PaperConsumption"] = 100,
+	},
+	-----------------------------------------------------------------
+	["AutomaticIntegrations"] = {
+		["Whitehill_RankCache"] = nil,
+		["Applegate_VoCoVo"] = false,
+		["Kybo_Walvo"] = true,
+		
+		["AllowPayWithPhoneAPI"] = false,
+	},
+	-----------------------------------------------------------------
+	["InGameStaff"] = {
+		["Enabled"] = false,
+		["StaffUsers"] = { 
+			112672616, -- Example (AlexG_1337)
+			199830788, -- Example (Coco_Beagle)
+			9109291923, -- Example (roaxcean)
+		},
+		["StaffGroups"] = { 
+			["5150453"] = {255, 254, 253}, -- Example (Whitehill)
+		},
+		["StaffThreshold"] = 3,
+	},
+	-----------------------------------------------------------------
+	["TransactionCompletion"] = {
+		["DisableEAS"] = true,
+		["AdditionalRemoval"] = { 
+			"RandomEventTest",
+		},
+	},
+	-----------------------------------------------------------------
+	["MiscUISettings"] = {
+		["StartCardOnlyMessage"] = "<b>Card Only</b>  No Coins/Notes Accepted",
+		["StartCashOnlyMessage"] = "<b>Cash Only</b>  No Debit/Credit Cards Accepted",
+		["StartNormMessage"] = "<b>Card</b> and <b>Cash</b> Payments Accepted",
+		["TakeItemsMessage"] = "Please take your items",
+		["RememberMessage"] = "Don't forget your receipt",
+		["RememberMessageCash"] = "Don't forget your change & receipt",
+		["FinishMessage"] = "Thanks for using this JSM Self Checkout",
+		["PayButtonTotal"] = false,
+		["DefaultUIAnimations"] = true,
+	},
+	-----------------------------------------------------------------
+	["RemoteAttendantSettings"] = {
+		-- Not Functional
+	},
+	-----------------------------------------------------------------
+	["Scan&ShopSettings"] = {
+		["TerminalSettings"] = {
+			["IdleMessage"] = "Welcome to JSM Scan & Shop.",
+			["WelcomeMessage"] = "Welcome to JSM Scan & Shop.",
+			["AutoRelease"] = true,
+			["ReleaseTimeout"] = 10,
+			["LowHandsetWarning"] = 5,
+			["ShowBoot"] = false, 
+		},
+		["HandsetSettings"] = {
+			["WelcomeScreen"] = true,
+			["ShowCurrency"] = true, 
+			["ItemLimit"] = 200,
+			["FinishMessage"] = "Thanks for using JSM Scan & Shop.", 
+		},
+		["CheckoutSettings"] = {
+			["BarcodeType"] = 2,
+		},
+		["AutoReturn"] = true, 		
+		["AllowExternal"] = false,
+	},
+	-----------------------------------------------------------------
+	["HotkeySettings"] = {
+		-- Not Functional
+	},
+	-----------------------------------------------------------------
+}
+return Settings
+
+local OperatorID = {
+	["1"] = {
+		["Name"] = "Store Employees",
+		["Type"] = "Employee",
+		["Password"] = "2020"
+	},	
+	["2"] = {
+		["Name"] = "Manager",
+		["Type"] = "Manager",
+		["Password"] = "2021"
+	},
+	["3"] = {
+		["Name"] = "Corporate",
+		["Type"] = "Administrator",
+		["Password"] = "2022"
+	},
+	["4"] = {
+		["Name"] = "Ownership",
+		["Type"] = "Administrator",
+		["Password"] = "2023"
+	},
+}
+return OperatorID
